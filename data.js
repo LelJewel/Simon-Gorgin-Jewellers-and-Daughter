@@ -910,7 +910,20 @@ window.SG_CATEGORIES = [
       { p: "I love their significance. Cut them with care, string them soundly and clasp them with the best!" },
       { p: "Most beads are cut from the offcuts of rock left over from making semi-precious stones. Small producers understand how to make a bead beautiful: they cut from the raw material. These are the ones I choose." },
       { p: "Unusual materials, engaging shapes and well-proportioned dimensions. Take a look at ours." },
-      { p: "Simon the Passionate" }
+      { p: "Simon the Passionate" },
+      // A dark panel that stands out under the introduction.
+      { panel: {
+        title: "Beads \u00b7 Pearls \u00b7 Beads \u00b7 Pearls",
+        points: [
+          "These are statement pieces of exceptional quality.",
+          "All beads have been cut and polished to the highest standard.",
+          "All qualities and classifications have been declared truthfully.",
+          "Simon has hand picked each row of beads.",
+          "Strung with our own designed clasps on matching colour silk."
+        ],
+        badge: "Free of charge",
+        note: "All stringing is guaranteed. If the stringing ever fails, return it to us and we will re-string it free of charge."
+      } }
     ] },
   { id: "preloved-rings", label: "Pre-Loved Rings" },
   { id: "preloved-earrings", label: "Pre-Loved Earrings" }

@@ -97,6 +97,10 @@
     .feature-panel a{color:#f4efe6}
     .repairs-cta .btn{background:#d9c29a;border:1px solid #d9c29a;color:#1d1b19;text-decoration:none}
     .repairs-cta .btn-light{background:transparent;border:1px solid #d9c29a;color:#f4efe6}
+    .cat-intro--split{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+    .cat-intro--split .feature-panel{margin:0;padding:32px 30px}
+    .cat-intro--split .feature-panel ol{font-size:16px}
+    @media (max-width:900px){.cat-intro--split{grid-template-columns:1fr;gap:8px}.cat-intro--split .feature-panel{margin-top:16px}}
     @media (max-width:600px){.feature-panel{padding:30px 20px}}`;
 
   function renderChrome() {
@@ -201,7 +205,12 @@
       const intro = $("#cat-intro"), cat = CATS.find((c) => c.id === current);
       if (intro) {
         const blocks = (cat && cat.intro) || [];
-        intro.innerHTML = blocks.map(introBlock).join("");
+        // With a panel, the story sits on the left and the panel on the right.
+        const panels = blocks.filter((b) => b.panel), text = blocks.filter((b) => !b.panel);
+        intro.classList.toggle("cat-intro--split", panels.length > 0);
+        intro.innerHTML = panels.length
+          ? `<div class="intro-text">${text.map(introBlock).join("")}</div><div class="intro-aside">${panels.map(introBlock).join("")}</div>`
+          : blocks.map(introBlock).join("");
         intro.hidden = !blocks.length;
       }
       grid.innerHTML = list.length ? list.map((p) => productCard(p)).join("")

@@ -911,7 +911,7 @@ window.SG_CATEGORIES = [
       { p: "Most beads are cut from the offcuts of rock left over from making semi-precious stones. Small producers understand how to make a bead beautiful: they cut from the raw material. These are the ones I choose." },
       { p: "Unusual materials, engaging shapes and well-proportioned dimensions. Take a look at ours." },
       { p: "Simon the Passionate" },
-      // A dark panel that stands out under the introduction.
+      // A panel that stands out beside the introduction.
       { panel: {
         title: "Beads \u00b7 Pearls \u00b7 Beads \u00b7 Pearls",
         points: [

@@ -82,21 +82,22 @@
     ["about.html", "About", "about"],
     ["contact.html", "Contact", "contact"]
   ];
-  // Styles for the dark feature panel and the repairs page, kept here so style.css needs no change.
+  // Styles for the feature panel and the repairs page, kept here so style.css needs no change.
+  // Colours come from the site itself (text colour and --line), so the panel follows the main palette.
   const EXTRA_CSS = `
-    .feature-panel{background:#1d1b19;color:#f4efe6;padding:40px 36px;margin:36px 0 8px;border-radius:2px;text-align:left}
-    .feature-panel .feature-title{color:#d9c29a;letter-spacing:.28em;text-align:center;margin:0 0 26px;font-size:15px}
+    .feature-panel{background:color-mix(in srgb,currentColor 4%,transparent);border:1px solid var(--line);padding:40px 36px;margin:36px 0 8px;text-align:left}
+    .feature-panel .feature-title{letter-spacing:.28em;text-align:center;margin:0 0 26px;font-size:15px}
     .feature-panel ol{margin:0 auto;padding-left:1.4em;max-width:620px;line-height:1.7;font-size:17px;font-weight:300}
     .feature-panel li{margin:0 0 10px;padding-left:6px}
-    .feature-panel li::marker{color:#d9c29a}
-    .feature-note{border-top:1px solid rgba(217,194,154,.4);margin:28px auto 0;padding-top:24px;max-width:620px;text-align:center}
-    .feature-note strong{display:block;color:#d9c29a;letter-spacing:.22em;font-size:18px;font-weight:400;margin-bottom:8px}
+    .feature-panel li::marker{font-size:.85em;opacity:.55}
+    .feature-note{border-top:1px solid var(--line);margin:28px auto 0;padding-top:24px;max-width:620px;text-align:center}
+    .feature-note strong{display:block;letter-spacing:.22em;font-size:18px;font-weight:400;margin-bottom:8px}
     .feature-note p{margin:0;font-size:16px}
     .repairs-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0 8px}
     .feature-panel.repairs-panel p{max-width:640px;margin:0 auto 16px;line-height:1.7;font-size:17px;font-weight:300}
-    .feature-panel a{color:#f4efe6}
-    .repairs-cta .btn{background:#d9c29a;border:1px solid #d9c29a;color:#1d1b19;text-decoration:none}
-    .repairs-cta .btn-light{background:transparent;border:1px solid #d9c29a;color:#f4efe6}
+    .feature-panel a{color:inherit}
+    .repairs-cta .btn{text-decoration:none}
+    .repairs-cta .btn-light{background:transparent;border:1px solid currentColor;color:inherit}
     .cat-intro--split{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
     .cat-intro--split .feature-panel{margin:0;padding:32px 30px}
     .cat-intro--split .feature-panel ol{font-size:16px}
@@ -168,13 +169,13 @@
     if (page === "wishlist") renderWishlist();
   });
 
-  // One block of a section introduction: { h } heading, { p } paragraph, or { panel } dark feature panel.
+  // One block of a section introduction: { h } heading, { p } paragraph, or { panel } feature panel.
   function introBlock(b) {
     if (b.h) return `<h2 class="caps">${esc(b.h)}</h2>`;
     if (b.panel) {
       const x = b.panel;
       return `<div class="feature-panel">
-        ${x.title ? `<p class="caps feature-title">${esc(x.title)}</p>` : ""}
+        ${x.title ? `<p class="caps muted feature-title">${esc(x.title)}</p>` : ""}
         <ol>${(x.points || []).map((t) => `<li>${esc(t)}</li>`).join("")}</ol>
         ${x.note ? `<div class="feature-note">${x.badge ? `<strong class="caps">${esc(x.badge)}</strong>` : ""}<p>${esc(x.note)}</p></div>` : ""}
       </div>`;

@@ -95,7 +95,7 @@
     .feature-note p{margin:0;font-size:16px}
     .repairs-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0 8px}
     .feature-panel.repairs-panel p{max-width:640px;margin:0 auto 16px;line-height:1.7;font-size:17px;font-weight:300}
-    .feature-panel a{color:inherit}
+    .feature-panel a:not(.btn){color:inherit}
     .repairs-cta .btn{text-decoration:none}
     .repairs-cta .btn-light{background:transparent;border:1px solid currentColor;color:inherit}
     .cat-intro--split{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}

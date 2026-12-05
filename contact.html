@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Simon Gorgin</title>
+<meta name="description" content="Contact Simon Gorgin about bespoke jewellery, repairs or a piece from the shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<main id="main">
+  <div class="page-head"><h1 class="page-title">Contact</h1>
+    <p class="page-intro">Questions about a piece, an idea for something bespoke, or just want to say hello? We'd love to hear from you.</p></div>
+  <div class="consult">
+    <aside class="consult-aside">
+      <h2>Phone</h2><p><a data-phone></a></p>
+      <h2>Email</h2><p><a data-email></a></p>
+      <h2>Instagram</h2><p><a data-instagram></a></p>
+      <h2>Bespoke</h2><p>Planning a commission? The <a href="bespoke.html#consultation">consultation form</a> helps us prepare for your first conversation.</p>
+    </aside>
+    <form class="consult-form" id="contact-form">
+      <div class="two-col">
+        <div class="field"><label for="c-name">Name</label><input type="text" id="c-name" name="Name" autocomplete="name" required></div>
+        <div class="field"><label for="c-email">Email</label><input type="email" id="c-email" name="Email" autocomplete="email" required></div>
+      </div>
+      <div class="field"><label for="c-subject">Subject</label><input type="text" id="c-subject" name="Subject" required></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="Message" required></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+      <div id="contact-msg"></div>
+    </form>
+  </div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

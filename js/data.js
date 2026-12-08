@@ -922,7 +922,7 @@ window.SG_CATEGORIES = [
           "Strung with our own designed clasps on matching colour silk."
         ],
         badge: "Free of charge",
-        note: "All stringing is guaranteed. If the stringing ever fails, return it to us and we will re-string it free of charge."
+        note: "All stringing is guaranteed. If the stringing fails, return it to us and we will re-string it free of charge."
       } }
     ] },
   { id: "preloved-rings", label: "Pre-Loved Rings" },

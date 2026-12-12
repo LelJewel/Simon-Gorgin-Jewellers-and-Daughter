@@ -153,7 +153,9 @@ button { font: inherit; color: inherit; }
 .card { --photo-max: 190px; }
 .card-top { display: flex; justify-content: space-between; align-items: center; padding: 6px 6px 0 16px; min-height: 40px; }
 .card-media { display: flex; align-items: center; justify-content: center; padding: 4px 16px 20px; }
-.card-media img, .card-media .placeholder { width: 100%; max-width: var(--photo-max); aspect-ratio: 1 / 1; object-fit: contain; transition: transform .5s ease; }
+/* Every card photo fills the same 3:4 frame, so tall necklace photos and square
+   ring photos line up. Square photos lose a little at the sides. */
+.card-media img, .card-media .placeholder { width: 100%; max-width: var(--photo-max); aspect-ratio: 3 / 4; object-fit: cover; transition: transform .5s ease; }
 .card:hover .card-media img { transform: scale(1.04); }
 .card-info { padding: 0 16px 20px; display: flex; flex-direction: column; gap: 4px; margin-top: auto; }
 .card-name { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 400; line-height: 1.5; text-wrap: balance; }

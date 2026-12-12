@@ -915,12 +915,11 @@ window.SG_CATEGORIES = [
       { p: "Simon the Passionate" },
       // A panel that stands out beside the introduction.
       { panel: {
-        title: "Beads \u00b7 Pearls \u00b7 Beads \u00b7 Pearls",
+        title: "Beads \u00b7 Pearls",
         points: [
           "These are statement pieces of exceptional quality.",
           "All beads have been cut and polished to the highest standard.",
           "All qualities and classifications have been declared truthfully.",
-          "Simon has hand picked each row of beads.",
           "Strung with our own designed clasps on matching colour silk."
         ],
         badge: "Free of charge",

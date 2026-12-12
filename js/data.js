@@ -418,7 +418,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr003", ref: "SGR003",
     name: "Pear Shaped Green Tourmaline & Blue Diamond Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 3400, stock: 1,
     metal: "Platinum",
     stones: "1.79ct pear shaped green tourmaline (10 × 7mm); halo of 28 blue diamonds",
     size: "UK N", weight: "9.9g",
@@ -428,7 +428,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr004", ref: "SGR004",
     name: "Purple Spinel Looping Diamond Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 7200, stock: 1,
     metal: "Platinum",
     stones: "3.94ct Madagascan purple spinel (10.8 × 9.1mm); 0.46ct brilliant cut diamonds",
     size: "UK K", weight: "10.8g",
@@ -438,7 +438,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr005", ref: "SGR005",
     name: "Rubellite & Diamond Halo Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 3800, stock: 1,
     metal: "18ct white gold",
     stones: "10 × 8mm rubellite tourmaline; 0.25ct brilliant cut diamonds",
     size: "UK N", weight: "5.5g",
@@ -448,7 +448,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr006", ref: "SGR006",
     name: "Radiant Cut Aquamarine Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 6400, stock: 1,
     metal: "Platinum",
     stones: "5.09ct radiant cut aquamarine (10mm); 0.29ct brilliant cut diamonds",
     size: "UK P", weight: "11g",
@@ -458,7 +458,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr007", ref: "SGR007",
     name: "Santa Maria Aquamarine Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 3995, stock: 1,
     metal: "Platinum",
     stones: "2.77ct emerald cut Santa Maria aquamarine (11 × 5.5mm); 8 blue diamonds, 0.22ct",
     size: "UK L", weight: "6.2g",
@@ -468,7 +468,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr008", ref: "SGR008",
     name: "Sapphire Wave Eternity Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 4600, stock: 1,
     metal: "18ct white gold",
     stones: "9 round blue sapphires, 1.21ct; two rows of brilliant cut diamonds, 0.21ct",
     size: "UK O½", weight: "6.3g",
@@ -478,7 +478,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr009", ref: "SGR009",
     name: "Yellow Chrysoberyl & Green Tourmaline Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 4400, stock: 1,
     metal: "18ct yellow gold",
     stones: "2.78ct cushion cut yellow chrysoberyl (7.5 × 7.9mm); two 6mm trilliant green tourmalines",
     size: "UK M", weight: "6.4g",
@@ -498,7 +498,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr011", ref: "SGR011",
     name: "Lime Tourmaline Tree Branch Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 3950, stock: 1,
     metal: "18ct yellow gold",
     stones: "4.25ct lime green tourmaline (11.2 × 9.6mm); natural brown diamonds",
     size: "UK O", weight: "5.2g",
@@ -508,7 +508,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr012", ref: "SGR012",
     name: "Wide Bombé Ring with Green, Blue & Pink Sapphires",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 5400, stock: 1,
     metal: "18ct white gold",
     stones: "Green, blue and pink sapphires, 2.14ct in total",
     size: "UK Q", weight: "13.5g",
@@ -518,7 +518,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr013", ref: "SGR013",
     name: "Wide Bombé Ring with Green, Blue & Yellow Sapphires",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 6450, stock: 1,
     metal: "18ct white gold",
     stones: "Green, blue and yellow sapphires, 2.21ct in total",
     size: "UK R", weight: "18g",
@@ -528,7 +528,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr014", ref: "SGR014",
     name: "Moonstone Bombé Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 4850, stock: 1,
     metal: "18ct yellow gold",
     stones: "13.5 × 10mm oval moonstone, superior quality",
     size: "UK R", weight: "11.85g",
@@ -538,7 +538,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr015", ref: "SGR015",
     name: "Bombé Ring with Pink, Blue & Yellow Sapphires",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 4450, stock: 1,
     metal: "18ct white gold",
     stones: "Blue, pink and yellow sapphires, approx. 0.60ct in total",
     size: "UK P½", weight: "11.2g",
@@ -548,7 +548,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr016", ref: "SGR016",
     name: "Marquise Sapphire & Diamond Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 2950, stock: 1,
     metal: "18ct yellow gold",
     stones: "Marquise sapphire, approx. 0.25ct (6 × 3mm); six 1.5mm brilliant cut diamonds",
     size: "UK O", weight: "7.4g",
@@ -558,7 +558,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr017", ref: "SGR017",
     name: "Pink Sapphire Trilliant Band",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 2200, stock: 1,
     metal: "18ct yellow gold",
     stones: "0.58ct trilliant pink sapphire (5.5mm)",
     size: "UK N½", weight: "4.3g",
@@ -568,7 +568,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr018", ref: "SGR018",
     name: "Three Colour Sapphire Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 4800, stock: 1,
     metal: "18ct yellow gold",
     stones: "Round yellow sapphire (6.5–7mm), pear pink sapphire (5 × 4mm), round blue sapphire (5mm); approx. 2.3ct in total",
     size: "UK N", weight: "9g",
@@ -578,7 +578,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr019", ref: "SGR019",
     name: "Slim Bombé Ring with Pink & Blue Sapphires",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 2750, stock: 1,
     metal: "18ct yellow gold",
     stones: "Two pink sapphires and one blue sapphire",
     size: "UK N½", weight: "6.4g",
@@ -588,7 +588,9 @@ window.SG_PRODUCTS = [
   {
     id: "sgr020", ref: "SGR020",
     name: "Gemstone Stacking Rings, Set of Four",
-    category: "rings", price: 6200, stock: 1,
+    category: "rings", price: null, stock: 1,
+    // Sold one by one: shown instead of "Price on request".
+    priceText: "£1,100 each with a coloured stone, £1,400 with the diamond", cardPrice: "From £1,100",
     metal: "18ct yellow gold",
     stones: "Pink sapphire, spessartite garnet, green tourmaline, 0.25ct diamond",
     size: "UK K½", weight: "13.9g (set)",
@@ -598,7 +600,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr021", ref: "SGR021",
     name: "Large Pink Rose Cut Sapphire Rubover Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 1000, stock: 1,
     metal: "18ct yellow gold",
     stones: "12.5 × 10.5mm pink sapphire",
     size: "UK M½", weight: "3.1g",
@@ -608,7 +610,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr022", ref: "SGR022",
     name: "Oval Rose Cut Pink Sapphire Rubover Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 800, stock: 1,
     metal: "18ct yellow gold",
     stones: "8 × 6mm oval pink sapphire",
     size: "UK P", weight: "2.3g",
@@ -618,7 +620,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr023", ref: "SGR023",
     name: "Tsavorite & Diamond Cluster Ring",
-    category: "rings", price: null, stock: 1,
+    category: "rings", price: 1500, stock: 1,
     metal: "18ct yellow and white gold",
     stones: "6 × 4.5mm fine tsavorite garnet; 14 diamonds",
     size: "UK N", weight: "3g",
@@ -638,7 +640,7 @@ window.SG_PRODUCTS = [
   {
     id: "sgr025", ref: "SGR025",
     name: "Curvy X Diamond Ring",
-    category: "rings", price: 2200, stock: 1,
+    category: "rings", price: 2700, stock: 1,
     metal: "Platinum",
     stones: "Three brilliant cut diamonds, 0.30ct",
     size: "UK N", weight: "5.5g",

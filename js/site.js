@@ -16,7 +16,8 @@
   const setUrl = (url) => { if (!window.SG_PREVIEW) history.replaceState(null, "", url); };
   const byId = (id) => PRODUCTS.find((p) => p.id === id);
   const catLabel = (id) => (CATS.find((c) => c.id === id) || {}).label || id;
-  const priceLabel = (p) => (p.stock <= 0 ? "Sold" : p.price == null ? "Price on request" : money(p.price));
+  // A piece can show its own price wording (priceText, and a shorter cardPrice for the shop grid).
+  const priceLabel = (p, card) => (p.stock <= 0 ? "Sold" : (card && p.cardPrice) || p.priceText || (p.price == null ? "Price on request" : money(p.price)));
   const typeLabel = (id) => (STORY_TYPES.find((t) => t.id === id) || {}).label || id;
 
   const ICON = {
@@ -157,7 +158,7 @@
         <button class="heart" data-wish="${p.id}" aria-pressed="${wish.has(p.id)}" aria-label="Save ${esc(p.name)} to wishlist">${ICON.heart}</button>
       </div>
       <a href="product.html?id=${encodeURIComponent(p.id)}" class="card-media" aria-label="${esc(p.name)}">${imgOrPlaceholder(p.images[0], p.name)}</a>
-      <a href="product.html?id=${encodeURIComponent(p.id)}" class="card-info" style="text-decoration:none"><span class="card-name">${esc(p.name)}</span><span class="card-price">${priceLabel(p)}</span></a>
+      <a href="product.html?id=${encodeURIComponent(p.id)}" class="card-info" style="text-decoration:none"><span class="card-name">${esc(p.name)}</span><span class="card-price">${priceLabel(p, true)}</span></a>
     </div>`;
   }
   document.addEventListener("click", (e) => {

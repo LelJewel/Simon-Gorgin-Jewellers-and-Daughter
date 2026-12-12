@@ -129,7 +129,7 @@
         <div class="contact-lines"><a href="tel:${C.phoneIntl}">${esc(C.phone)}</a><br><a href="mailto:${C.email}">${esc(C.email)}</a>${C.instagram ? `<br><a href="${esc(C.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ""}</div>
       </div>`);
 
-    const showCta = !["bespoke", "contact", "basket", "repairs"].includes(page);
+    const showCta = !["bespoke", "contact", "basket", "repairs", "about", "home"].includes(page);
     document.body.insertAdjacentHTML("beforeend", `
       <footer class="site-footer">
         ${showCta ? `<div class="footer-cta"><p class="caps muted">Have something in mind?</p><h2>Every piece can be made just for you.</h2><a href="bespoke.html#consultation" class="btn">Start a consultation</a></div>` : ""}
